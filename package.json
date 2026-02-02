@@ -1,0 +1,31 @@
+{
+  "name": "@2nist/music-theory",
+  "version": "1.0.0",
+  "description": "Music theory utilities for chord/scale generation, interval calculation, and harmony rules",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./chords": "./lib/chords.js",
+    "./scales": "./lib/scales.js",
+    "./intervals": "./lib/intervals.js"
+  },
+  "scripts": {
+    "test": "node test/run.js",
+    "test:chords": "node test/test-chords.js",
+    "test:scales": "node test/test-scales.js"
+  },
+  "keywords": [
+    "music-theory",
+    "chords",
+    "scales",
+    "intervals",
+    "harmony",
+    "composition"
+  ],
+  "author": "2nist",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/2nist/music-theory"
+  }
+}
